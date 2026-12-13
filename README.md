@@ -21,12 +21,6 @@ Notes: If you are using buck converters to power Raspberry Pi boards, make sure 
 
 ---
 
-## 𖤓 Schematic
-
-![NodePilot Schematic](/images/NodePilot.svg)
-
----
-
 ## 📐 PCB
 
 ![NodePilot PCB](/images/NodePilotPCB.png)
